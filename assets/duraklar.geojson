@@ -49,7 +49,7 @@
       "properties": {
         "name": "merkez",
         "title": "Merkez",
-        "labelPosition": "top"
+        "labelPosition": "right"
       },
       "geometry": {
         "type": "Polygon",
