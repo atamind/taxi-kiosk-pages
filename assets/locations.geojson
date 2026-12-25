@@ -3500,7 +3500,7 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Yeşilova Mh.",
+        "name": "Yeşilova Mahallesi",
         "visibility": true
       },
       "geometry": {
@@ -4212,19 +4212,6 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Yeşilova Mh."
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.1995656,
-          38.4312397
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "MyVia 414",
         "visibility": true
       },
@@ -4308,6 +4295,19 @@
         "coordinates": [
           27.1957432,
           38.4573947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yeşilova Mahallesi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2028724,
+          38.4385082
         ]
       }
     }
