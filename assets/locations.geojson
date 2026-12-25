@@ -774,19 +774,6 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Özkanlar"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.2009123,
-          38.4594769
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "Küçükpark"
       },
       "geometry": {
@@ -3006,19 +2993,6 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Osmangazi Mahallesi"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.210217,
-          38.481948
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "Tepekule Mahallesi",
         "visibility": true
       },
@@ -4321,6 +4295,19 @@
         "coordinates": [
           27.1867197,
           38.4630559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Özkanlar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1957432,
+          38.4573947
         ]
       }
     }
